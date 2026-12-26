@@ -1,0 +1,1 @@
+print("Simmer 600ml chicken stock with ginger, garlic and shiitake 10 minutes; whisk in miso, soy and sesame oil, cook noodles 2 minutes in it, and top with a 6.5-minute egg, scallions, corn and chili oil.")
